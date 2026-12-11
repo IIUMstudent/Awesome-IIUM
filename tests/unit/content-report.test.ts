@@ -1,3 +1,6 @@
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
 	checkBrandToolkit,
@@ -7,6 +10,7 @@ import {
 	extractLinks,
 	findPastSessions,
 	findStalePages,
+	knownSites,
 	loadConfig,
 	loadCoverage,
 	renderReport,
@@ -32,10 +36,34 @@ describe('siteKey', () => {
 		);
 	});
 
+	it('folds WordPress feeds, assets and APIs into the host', () => {
+		for (const path of [
+			'wp-content/a.css',
+			'wp-json/x',
+			'feed/',
+			'xmlrpc.php',
+		]) {
+			expect(siteKey(`https://kulliyyah.iium.edu.my/${path}`, multi)).toBe(
+				'kulliyyah.iium.edu.my',
+			);
+		}
+	});
+
 	it('ignores non-IIUM and look-alike domains', () => {
 		expect(siteKey('https://example.com', multi)).toBeNull();
 		expect(siteKey('https://notiium.edu.my', multi)).toBeNull();
 		expect(siteKey('mailto:x@iium.edu.my', multi)).toBeNull();
+	});
+});
+
+describe('knownSites', () => {
+	it('counts a multi-site host as known once one of its sites is listed', () => {
+		const file = join(mkdtempSync(join(tmpdir(), 'known-')), 'page.md');
+		writeFileSync(file, '[CCSC](https://centre.iium.edu.my/ccsc/)');
+		const known = knownSites([file], multi);
+		expect(known.has('centre.iium.edu.my/ccsc')).toBe(true);
+		expect(known.has('centre.iium.edu.my')).toBe(true);
+		expect(known.has('centre.iium.edu.my/sdc')).toBe(false);
 	});
 });
 

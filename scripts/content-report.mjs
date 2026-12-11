@@ -120,8 +120,20 @@ export function siteKey(raw, multiSiteHosts = []) {
 	if (host !== 'iium.edu.my' && !host.endsWith('.iium.edu.my')) return null;
 	if (!multiSiteHosts.includes(host)) return host;
 	const segment = url.pathname.split('/').filter(Boolean)[0]?.toLowerCase();
-	return segment ? `${host}/${segment}` : host;
+	return segment && !CMS_PATHS.has(segment) ? `${host}/${segment}` : host;
 }
+
+// WordPress plumbing on the multi-site hosts: feeds, assets and APIs, not sites.
+const CMS_PATHS = new Set([
+	'comments',
+	'feed',
+	'wp-admin',
+	'wp-content',
+	'wp-includes',
+	'wp-json',
+	'wp-login.php',
+	'xmlrpc.php',
+]);
 
 /** Absolute links in an HTML page or sitemap. */
 export function extractLinks(body, baseUrl) {
@@ -144,7 +156,10 @@ export function knownSites(files, multiSiteHosts) {
 	for (const file of files) {
 		for (const url of extractUrls(readFileSync(file, 'utf8'))) {
 			const key = siteKey(url, multiSiteHosts);
-			if (key) known.add(key);
+			if (!key) continue;
+			known.add(key);
+			// Listing centre.iium.edu.my/ccsc means the centre.iium.edu.my portal is covered too.
+			known.add(key.split('/')[0]);
 		}
 	}
 	return known;
