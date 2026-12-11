@@ -1,6 +1,7 @@
 ---
 title: 'License'
 description: CC0 1.0 Universal license text for Awesome IIUM content.
+lastUpdated: 2026-12-11
 ---
 
 Creative Commons Legal Code

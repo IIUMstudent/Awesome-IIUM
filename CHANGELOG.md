@@ -28,6 +28,8 @@ and this project adheres to
 
 ### Added
 
+- Student Union section in Student Life, plus I-FIRST (help desk tickets) and
+  iKnow (IIUM knowledge portal) in Official Sources and IT & Accounts.
 - Search engine and link preview improvements: every page now has its own title,
   description and share link (before, every page shared the home page's),
   structured data saying the site is about IIUM (also UIA/UIAM), and
@@ -41,6 +43,9 @@ and this project adheres to
 
 ### Fixed
 
+- The monthly content report no longer lists WordPress feeds, assets and APIs as
+  missing sites, and counts a multi-site host as known once one of its sites is
+  in the guide. Staff-only and dead hosts it found are now ignored.
 - The live site had stopped updating since February: deploys pushed a `gh-pages`
   branch, but GitHub Pages publishes from GitHub Actions. The deploy workflow
   now publishes with `actions/deploy-pages`.

@@ -36,6 +36,8 @@ and staff: account problems, Wi-Fi, email and other IT issues.
 
 - [ITD FAQ](https://division.iium.edu.my/itd/faq/) - Answers to common problems:
   Wi-Fi, email, Microsoft 365, Adobe and more.
+- [I-FIRST](https://i-first.iium.edu.my/portal) - Submit a question, request or
+  complaint as a ticket and follow it up. Works off campus.
 - [iStack](https://istack.iium.edu.my/) - The help desk's knowledge base. Opens
   only on the campus network.
 - Email: `servicedesk@iium.edu.my`

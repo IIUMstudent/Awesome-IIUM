@@ -161,6 +161,7 @@ KSTCL was called the Kulliyyah of Languages and Management (KLM) until 2024.
 | **Digital Manuscripts** | [manuscript.iium.edu.my](https://manuscript.iium.edu.my/)     |
 | **Conferences**         | [conference.iium.edu.my](https://conference.iium.edu.my/)     |
 | **UNESCO Flagship**     | [iium.edu.my/unesco](https://www.iium.edu.my/unesco/)         |
+| **iKnow**               | [iknow.iium.edu.my](https://iknow.iium.edu.my/search)         |
 
 ## 👥 Community
 
@@ -181,6 +182,7 @@ KSTCL was called the Kulliyyah of Languages and Management (KLM) until 2024.
 | **Bookshop**             | [bookshop.iium.edu.my](https://bookshop.iium.edu.my/)                 | University bookshop                          |
 | **ITD FAQ**              | [division.iium.edu.my/itd/faq](https://division.iium.edu.my/itd/faq/) | Wi-Fi, accounts, software                    |
 | **iStack**               | [istack.iium.edu.my](https://istack.iium.edu.my/)                     | IT help knowledge base (campus network only) |
+| **I-FIRST**              | [i-first.iium.edu.my](https://i-first.iium.edu.my/portal)             | Submit and track help desk tickets           |
 | **Microcredential**      | [microcredential.iium.edu.my](https://microcredential.iium.edu.my/)   | Short courses                                |
 | **Young Global Leaders** | [ygl.iium.edu.my](https://ygl.iium.edu.my/)                           | YGL programme                                |
 | **Souq**                 | [souq.iium.edu.my](https://souq.iium.edu.my/)                         | Marketplace (campus network only)            |

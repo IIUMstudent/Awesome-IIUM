@@ -1,6 +1,7 @@
 ---
 title: 'Code of Conduct'
 description: Community standards and enforcement guidance for Awesome IIUM.
+lastUpdated: 2026-12-11
 ---
 
 ## Our Pledge
@@ -60,7 +61,7 @@ individual is representing the community in public spaces.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported by opening an issue at
-<https://github.com/iiumstudent/Awesome-IIUM/issues>. All complaints will be
+<https://github.com/IIUMstudent/Awesome-IIUM/issues>. All complaints will be
 reviewed promptly, fairly, and with strict confidentiality.
 
 ## Attribution

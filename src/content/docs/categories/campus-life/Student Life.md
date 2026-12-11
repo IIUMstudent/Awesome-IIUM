@@ -1,7 +1,7 @@
 ---
 title: '💡 Student Life Tips & Hacks'
 description: Practical tips for living and studying at IIUM.
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 A collection of community-sourced tips for surviving and thriving at IIUM.
@@ -35,3 +35,11 @@ A collection of community-sourced tips for surviving and thriving at IIUM.
   entering the campus.
 - **Transporters**: For late-night or urgent transport, check the community
   Telegram groups (Brothers/Sisters specific).
+
+## 🗳️ Student Union
+
+The [IIUM Student Union](https://office.iium.edu.my/ocd/iium-student-union/)
+(IIUMSU), set up in 2019, is the highest student body at IIUM. It looks after
+students' interests and speaks for them to the university and to outside bodies.
+Students on all campuses elect its executive officers in an election run by the
+IIUM Election Commission. The union page opens only on the campus network.
