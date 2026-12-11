@@ -6,6 +6,8 @@
 			"**",
 			"!**/.astro",
 			"!**/dist",
+			"!**/playwright-report",
+			"!**/test-results",
 			"!**/public/api/status.json",
 			"!**/node_modules"
 		]
