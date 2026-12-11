@@ -305,7 +305,14 @@ Some IIUM services may timeout during link checking:
 - `alumni`, `istack`, `iiumfm`, `souq`, `vendor` - Exist only on campus DNS; the
   guide marks them "campus network only"
 - `censerve.iium.edu.my` - CENSERVE (timeout issues)
+- `myrepo`, `prereg`, `sasmec` and `upu.mohe.gov.my` - Send an incomplete TLS
+  certificate chain, which browsers repair and link checkers reject (checked
+  2026-12-11)
 - Kulliyyah subdomains (varies by campus)
+
+The weekly link check skips the campus-only and TLS hosts above, listed in
+[`.lycheeignore`](.lycheeignore), so they don't reopen the broken links issue.
+When a host is fixed or a new one appears, update both lists.
 
 These are institutional infrastructure issues and cannot be fixed externally. If
 a link consistently times out but is known to work, add a note in the

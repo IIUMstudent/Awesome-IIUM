@@ -1,0 +1,21 @@
+# Links lychee skips in the weekly external check (link-checker.yml).
+# Each one works for students but fails from GitHub's runners because of
+# the site's own server, so the link stays in the guide. Keep this list in
+# step with "Known Issues" in CONTENT_GUIDELINES.md. Checked 2026-12-11.
+
+# Answer only on the campus network; time out or refuse from outside.
+^https?://alumni\.iium\.edu\.my
+^https?://centre\.iium\.edu\.my
+^https?://engine\.iium\.edu\.my
+^https?://iiumfm\.iium\.edu\.my
+^https?://istack\.iium\.edu\.my
+^https?://office\.iium\.edu\.my
+^https?://souq\.iium\.edu\.my
+^https?://vendor\.iium\.edu\.my
+
+# Serve an incomplete TLS certificate chain. Browsers fill the gap,
+# link checkers cannot.
+^https?://myrepo\.iium\.edu\.my
+^https?://prereg\.iium\.edu\.my
+^https?://sasmec\.iium\.edu\.my
+^https?://upu\.mohe\.gov\.my
