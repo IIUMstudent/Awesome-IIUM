@@ -16,10 +16,8 @@ lastUpdated: 2026-10-14
   materials, assignments, and quizzes.
 - [IIUM Portal (my.iium)](https://my.iium.edu.my/) - Gateway to portals,
   password reset, and account services.
-- [Pre-Registration System](http://prereg1.iium.edu.my/) - Course registration,
+- [Pre-Registration System](https://prereg.iium.edu.my/) - Course registration,
   add/drop, and schedule viewing.
-- [Minor Packages & Free Electives](https://iium.edu.my/programme/show/minor-packages-and-free-elective-courses) -
-  Minors you can take alongside your degree.
 
 ## 🧮 Tools & Utilities
 

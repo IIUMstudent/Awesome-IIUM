@@ -51,11 +51,6 @@ Heritage or a Bachelor of Human Sciences, majoring in one of the departments.
 Master's and PhD programmes are also offered. Current programmes are on the
 [AHAS KIRKHS website](https://kulliyyah.iium.edu.my/ahaskirkhs/).
 
-## 👥 Student Society
-
-- [IRKHS Student Society](https://club.iium.edu.my/irkhsss/) - Events and guides
-  for KIRKHS students.
-
 ## 🔗 Quick Links
 
 - [i-Ma'luum](https://imaluum.iium.edu.my/) - Student portal

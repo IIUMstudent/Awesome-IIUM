@@ -38,7 +38,7 @@ Dates change every semester, so always check the official sources:
 
 ## 🔗 Links
 
-- [Pre-Registration system](http://prereg1.iium.edu.my/) - Register, add and
+- [Pre-Registration system](https://prereg.iium.edu.my/) - Register, add and
   drop courses.
 - [AMAD](https://division.iium.edu.my/amad/) - Academic calendars and important
   dates.

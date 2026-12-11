@@ -3,7 +3,7 @@ title: 'IT & Accounts'
 description:
   'Getting online at IIUM: Wi-Fi, passwords, student portals and the ICT help
   desk.'
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 > Your IIUM accounts and how to fix them when they stop working.
@@ -18,25 +18,26 @@ lastUpdated: 2026-10-14
 - **IIUM Live email** (`@live.iium.edu.my`) - Your Microsoft 365 account, with
   free Office. Activate it in i-Ma'luum under _My Services_ → _Office 365 - Self
   Register_; see [Essential Software](../../campus-life/software/).
-- **Forgot your password?** Reset it at
-  [passwordreset.iium.edu.my](https://passwordreset.iium.edu.my/), or contact
-  the ICT Help Desk if your account is locked.
+- **Forgot your password?** Use _Self Portal/Email Password Reset_ on
+  [my.iium.edu.my](https://my.iium.edu.my/), or contact the ICT Help Desk if
+  your account is locked.
 
 ## 📶 Wi-Fi
 
 Connect to the **IIUM-Student** network, then sign in on the login page that
 opens with your matric number and your i-Ma'luum password. Step-by-step guides
 and fixes for common problems are in the
-[ICT Help Desk FAQ](https://istack.iium.edu.my/books/faq-ict-services-help-desk/page/how-to-connect-to-iium-student-wi-fi).
+[ITD FAQ](https://division.iium.edu.my/itd/faq/) (under _WIFI_).
 
 ## 🆘 ICT Help Desk
 
 The Information Technology Division (ITD) runs a single help desk for students
 and staff: account problems, Wi-Fi, email and other IT issues.
 
-- [ICT Help Desk FAQ](https://istack.iium.edu.my/books/faq-ict-services-help-desk) -
-  Answers to common problems.
-- [Service Desk](http://servicedesk.iium.edu.my/) - Report a problem.
+- [ITD FAQ](https://division.iium.edu.my/itd/faq/) - Answers to common problems:
+  Wi-Fi, email, Microsoft 365, Adobe and more.
+- [iStack](https://istack.iium.edu.my/) - The help desk's knowledge base. Opens
+  only on the campus network.
 - Email: `servicedesk@iium.edu.my`
 
 ## 💻 Software

@@ -24,12 +24,10 @@ lastUpdated: 2026-10-14
 
 For each campus's location and how to get there, see [Campuses](../campuses/).
 
-- **[Official IIUM Map](https://www.iium.edu.my/my/page/campus-map)** - Navigate
-  Gombak and other campuses.
+- **[Official IIUM Map](https://view.genially.com/668e8f78e8107e1a523eab00/interactive-image-iium-all-campuses)** -
+  Interactive map of all IIUM campuses, linked from the IIUM contact page.
 - **[OpenStreetMap - IIUM Gombak](https://www.openstreetmap.org/search?query=International%20Islamic%20University%20Malaysia)** -
   Detailed community-mapped view of buildings and paths.
-- **[IIUM i-Space](https://dev.iium.edu.my)** - Spatial information from the
-  Development Division (internal/admin view).
 
 ## 🏠 Accommodation (Mahallah)
 

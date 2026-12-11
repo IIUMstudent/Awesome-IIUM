@@ -115,7 +115,7 @@ _阅读其他语言版本：[English](../), [Melayu](../ms/), [العربية](.
 - [IIUM 校友门户](https://alumni.iium.edu.my/) - 连接校友与母校，并提供信息和服务，如校友 Touch
   n Go 卡、校友回馈活动、校友画廊、校友成功故事等。
 - [校友 - 马来西亚国际伊斯兰大学](https://alumni.iium.edu.my/) - 为校友提供信息和资源，如校友门户、校友名录、校友活动、校友福利等。
-- [校友关系部](https://division.iium.edu.my/ard/) - 管理校友关系和活动以及学生职业服务。它包括校友关系科 (ARS)、学生职业服务科 (SCSS)、IIUM 创业组 (IEU) 等部门。
+- [校友关系部](https://alumni.iium.edu.my/) - 管理校友关系和活动以及学生职业服务。它包括校友关系科 (ARS)、学生职业服务科 (SCSS)、IIUM 创业组 (IEU) 等部门。
 
 ## IIUM 新闻和媒体
 
@@ -137,8 +137,7 @@ _阅读其他语言版本：[English](../), [Melayu](../ms/), [العربية](.
 
 本部分提供 IIUM 社区服务和外展活动的信息和服务。
 
-- [社区参与和服务中心 (CENSERVE)](https://censerve.iium.edu.my/) - 为教职员工和学生提供规划和执行社区参与活动的平台。包括项目、俱乐部、计划、活动等。
-- [CENSERVE – 社区参与和服务中心](https://censerve.iium.edu.my/) - 展示 CENSERVE 的社区参与和服务倡议。包括新闻、画廊、地图、奖项、SDG 重点领域、合作伙伴等。
+- [STADD](https://division.iium.edu.my/stadd/) - 负责社区参与的 CENSERVE 现为学生事务与发展处 (STADD) 的一个部门。
 
 ## IIUM 文化和价值观
 

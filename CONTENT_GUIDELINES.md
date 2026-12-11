@@ -298,6 +298,10 @@ pnpm run format:md        # Auto-fix formatting
 Some IIUM services may timeout during link checking:
 
 - `lib.iium.edu.my` - Library portal (slow response)
+- `centre.iium.edu.my`, `office.iium.edu.my` - Answer on the campus network but
+  time out from outside it (seen 2026-12-11)
+- `alumni`, `istack`, `iiumfm`, `souq`, `vendor` - Exist only on campus DNS;
+  the guide marks them "campus network only"
 - `censerve.iium.edu.my` - CENSERVE (timeout issues)
 - Kulliyyah subdomains (varies by campus)
 

@@ -1,7 +1,7 @@
 {
 	"$comment": "Used by scripts/content-report.mjs. 'seeds' are official pages (or sitemaps) whose links are scanned for IIUM sites the guide doesn't list yet. Add a site to 'ignore' (as shown in the report) to stop it being reported.",
 	"seeds": [
-		"https://www.iium.edu.my/v2/",
+		"https://www.iium.edu.my/",
 		"https://www.iium.edu.my/sitemap.xml",
 		"https://centre.iium.edu.my/",
 		"https://division.iium.edu.my/",

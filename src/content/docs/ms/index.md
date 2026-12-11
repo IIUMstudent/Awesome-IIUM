@@ -159,7 +159,7 @@ di UIAM.
 - [Alumni - Universiti Islam Antarabangsa Malaysia](https://alumni.iium.edu.my/) -
   Menyediakan maklumat dan sumber untuk alumni seperti portal alumni, direktori
   alumni, acara alumni, faedah alumni, dll.
-- [Bahagian Perhubungan Alumni](https://division.iium.edu.my/ard/) - Menguruskan
+- [Bahagian Perhubungan Alumni](https://alumni.iium.edu.my/) - Menguruskan
   hubungan dan aktiviti alumni serta perkhidmatan kerjaya pelajar. Ia termasuk
   bahagian seperti Bahagian Perhubungan Alumni (ARS), Bahagian Perkhidmatan
   Kerjaya Pelajar (SCSS), Unit Keusahawanan UIAM (IEU), dll.
@@ -203,13 +203,9 @@ penerbitan di UIAM.
 Bahagian ini menyediakan maklumat dan perkhidmatan untuk khidmat masyarakat dan
 jangkauan di UIAM.
 
-- [Pusat Penglibatan dan Perkhidmatan Komuniti (CENSERVE)](https://censerve.iium.edu.my/) -
-  Menyediakan platform untuk kakitangan dan pelajar merancang dan melaksanakan
-  aktiviti penglibatan komuniti. Ia termasuk program, kelab, projek, acara, dll.
-- [CENSERVE – Pusat Penglibatan dan Perkhidmatan Komuniti](https://censerve.iium.edu.my/) -
-  Mempamerkan inisiatif penglibatan dan perkhidmatan komuniti oleh CENSERVE. Ia
-  termasuk berita, galeri, pemetaan, anugerah, bidang tumpuan SDG, rakan kongsi,
-  dll.
+- [STADD](https://division.iium.edu.my/stadd/) - CENSERVE, jabatan penglibatan
+  komuniti UIAM, kini berada di bawah Bahagian Hal Ehwal dan Pembangunan Pelajar
+  (STADD).
 
 ## Budaya dan Nilai UIAM
 

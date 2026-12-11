@@ -9,9 +9,9 @@ Software IIUM provides to students, and other tools students rely on.
 
 ## 🏢 From IIUM
 
-- **[Microsoft 365](https://istack.iium.edu.my/books/faq-ict-services-help-desk/page/microsoft-office-for-free)** -
-  Free Microsoft Office (Word, Excel, PowerPoint and more) on up to five
-  devices. First activate your IIUM Live email (`@live.iium.edu.my`): in
+- **[Microsoft 365](https://division.iium.edu.my/itd/faq/)** - Free Microsoft
+  Office (Word, Excel, PowerPoint and more) on up to five devices. First
+  activate your IIUM Live email (`@live.iium.edu.my`): in
   [i-Ma'luum](https://imaluum.iium.edu.my/), under _My Services_, choose _Office
   365 - Self Register_. Then sign in at
   [portal.office.com](https://portal.office.com/) with that address.

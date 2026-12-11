@@ -25,9 +25,6 @@ and finance, including Islamic banking and finance, at the Gombak campus.
   the current management team.
 - [About KENMS](https://kulliyyah.iium.edu.my/kenms/about-kenms/) - History,
   vision and mission.
-- [Minor Packages & Free Electives](https://iium.edu.my/programme/show/minor-packages-and-free-elective-courses) -
-  Minors open to students from every kulliyyah, such as Accounting,
-  Entrepreneurship, Islamic Economics and Islamic Finance.
 
 ## 📚 Departments
 

@@ -24,5 +24,5 @@ Stay updated with the latest events and programs happening on campus.
   field of study.
 - **University-wide**: Convocation festivals, sports competitions, and cultural
   nights.
-- **Community Service**: Volunteer opportunities through
-  [CENSERVE](https://censerve.iium.edu.my/).
+- **Community Service**: Volunteer opportunities through CENSERVE, the community
+  engagement department of [STADD](https://division.iium.edu.my/stadd/).

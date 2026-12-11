@@ -22,8 +22,8 @@ campus.
   current management team.
 - [About KOP](https://kulliyyah.iium.edu.my/kop/about-kop/)
 - [Postgraduate Programmes](https://kulliyyah.iium.edu.my/kop/postgraduate/)
-- [Bachelor of Pharmacy](https://a.iium.edu.my/programme/show/bachelor-of-pharmacy) -
-  Programme details on the IIUM website.
+- [Bachelor of Pharmacy](https://kulliyyah.iium.edu.my/kop/bachelor-of-pharmacy/) -
+  Programme details on the KOP website.
 
 ## 📚 Departments
 

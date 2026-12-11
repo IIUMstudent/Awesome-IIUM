@@ -14,7 +14,7 @@ lastUpdated: 2026-10-14
   IIUM's office for international students, including the Visa Unit.
 - [General Information for International Students](https://office.iium.edu.my/international/general-information/) -
   What to know before you arrive.
-- [Student Pass: New Applications](https://office.iium.edu.my/international/new-application-im14u/) -
+- [Student Pass: New Students](https://office.iium.edu.my/international/visa-pass/new-student/) -
   The step-by-step procedure for getting your student pass.
 - [EMGS Student Visa Portal](https://visa.educationmalaysia.gov.my/) - Education
   Malaysia Global Services processes all student pass applications.
@@ -35,7 +35,7 @@ Your student pass (visa) is processed by **Education Malaysia Global Services
    endorsed.
 
 The exact steps, documents and fees are on the
-[Office of International Affairs](https://office.iium.edu.my/international/new-application-im14u/)
+[Office of International Affairs](https://office.iium.edu.my/international/visa-pass/)
 page and the [EMGS portal](https://visa.educationmalaysia.gov.my/). Renew your
 pass before it expires: the Visa Unit can tell you when to start.
 

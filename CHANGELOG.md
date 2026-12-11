@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Link check from the campus network (2026-12-10/11): replaced or removed links
+  to sites that no longer exist (prereg1, passwordreset, servicedesk, ezproxy,
+  censerve, radio, dev, the old ARD page, iStack help pages, programme pages and
+  the campus-map page), moved `/v2/` links to their current paths, and marked
+  sites that open only on the campus network. Official Sources now lists about
+  30 more centres, offices, divisions, institutes and research services.
 - New look based on the IIUM Brand Toolkit: IIUM turquoise and gold, slab-serif
   headings, a gold header rule and a landing page with section cards
   ([DESIGN.md](DESIGN.md)).

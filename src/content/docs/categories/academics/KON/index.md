@@ -20,8 +20,8 @@ campus.
 
 - [KON Website](https://kulliyyah.iium.edu.my/kon/) - Programmes, staff, the
   current management team and contacts.
-- [Bachelor of Nursing (Honours)](https://iium.edu.my/programme/show/bachelor-of-nursing-honours) -
-  Programme details on the IIUM website.
+- [Undergraduate Programme](https://kulliyyah.iium.edu.my/kon/undergraduate-programme/) -
+  Bachelor of Nursing (Honours) details on the KON website.
 
 ## 📚 Departments
 
