@@ -314,6 +314,10 @@ The weekly link check skips the campus-only and TLS hosts above, listed in
 [`.lycheeignore`](.lycheeignore), so they don't reopen the broken links issue.
 When a host is fixed or a new one appears, update both lists.
 
+Timeouts don't count as broken either: `my`, `irep`, `huris`, `research` and
+other IIUM hosts answer in Malaysia but time out from GitHub's US runners (seen
+2026-12-11). A dead link still shows up as a 404 or a DNS error.
+
 These are institutional infrastructure issues and cannot be fixed externally. If
 a link consistently times out but is known to work, add a note in the
 description:

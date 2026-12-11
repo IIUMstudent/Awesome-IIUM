@@ -18,8 +18,9 @@ and this project adheres to
   updates wait two days (pnpm refuses releases under a day old), and an update
   that cannot merge automatically is labelled `needs-human` with a comment.
 - The weekly link check skips hosts that fail for server-side reasons
-  (campus-only sites and incomplete TLS chains, listed in `.lycheeignore`);
-  the links stay in the guide.
+  (campus-only sites and incomplete TLS chains, listed in `.lycheeignore`)
+  and no longer counts timeouts from GitHub's runners as broken; the links
+  stay in the guide.
 - The content refresh can run on a Claude Pro or Max subscription token
   (`CLAUDE_CODE_OAUTH_TOKEN`) as well as an API key.
 - Link check from the campus network (2026-12-10/11): replaced or removed links

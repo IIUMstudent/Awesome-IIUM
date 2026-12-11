@@ -55,6 +55,9 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # Social networks block automated requests, so they are skipped.
+          # Timeouts are not failures: several IIUM hosts (my, irep, huris,
+          # research, ...) answer in Malaysia but drop GitHub's US runners
+          # (seen 2026-12-11). Dead links still fail with 404 or DNS errors.
           args: >
             --no-progress
             --root-dir ${{ github.workspace }}/_site
@@ -62,6 +65,7 @@ jobs:
             --exclude-path _site/Awesome-IIUM/pagefind
             --exclude 'iiumstudent\.github\.io|instagram\.com|facebook\.com|linkedin\.com|twitter\.com|x\.com'
             --accept '200..=299,403,429'
+            --accept-timeouts
             --max-retries 3
             --timeout 30
             '_site/**/*.html'
