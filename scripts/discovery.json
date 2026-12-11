@@ -1,5 +1,5 @@
 {
-	"$comment": "Used by scripts/content-report.mjs. 'seeds' are official pages (or sitemaps) whose links are scanned for IIUM sites the guide doesn't list yet. Add a site to 'ignore' (as shown in the report) to stop it being reported. Ignored beyond the defaults (checked 2026-12-11): staff and admin systems behind CAS or on internal ports, hosts that no longer answer (albiruni ecurev1, ilmos, radio, servicedesk, the old ARD page), italeemc (reached through italeem), and flagship/ombudsman paths the guide lists under www.iium.edu.my.",
+	"$comment": "Used by scripts/content-report.mjs. 'seeds' are official pages (or sitemaps) whose links are scanned for IIUM sites the guide doesn't list yet. Add a site to 'ignore' (as shown in the report) to stop it being reported. Ignored beyond the defaults (checked 2026-12-11): staff and admin systems behind CAS or on internal ports, hosts that no longer answer (albiruni ecurev1, ilmos, radio, servicedesk, the old ARD page), italeemc (reached through italeem), flagship/ombudsman paths the guide lists under www.iium.edu.my, staff tools from the myapps page (ecurev2 curriculum evaluation, opgs placement grading), and two hosts that answer only on campus and could not be checked as student resources (sfs, the Student Feedback Survey on the staff apps page; rce2g, RCE Greater Gombak).",
 	"seeds": [
 		"https://www.iium.edu.my/",
 		"https://www.iium.edu.my/sitemap.xml",
@@ -28,15 +28,19 @@
 		"division.iium.edu.my/ard",
 		"e-meeting.iium.edu.my",
 		"eas-admin.iium.edu.my",
+		"ecurev2.iium.edu.my",
 		"edms.iium.edu.my",
 		"fapps.iium.edu.my",
 		"flagship.iium.edu.my",
 		"ilmos.iium.edu.my",
 		"italeemc.iium.edu.my",
 		"office.iium.edu.my/ombudsman",
+		"opgs.iium.edu.my",
 		"radio.iium.edu.my",
+		"rce2g.iium.edu.my",
 		"rmsv2.iium.edu.my",
-		"servicedesk.iium.edu.my"
+		"servicedesk.iium.edu.my",
+		"sfs.iium.edu.my"
 	],
 	"staleAfterDays": 180,
 	"brandToolkit": {

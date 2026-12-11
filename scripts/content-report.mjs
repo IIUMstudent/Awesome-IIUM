@@ -323,13 +323,13 @@ export function renderReport({
 	if (brand.failed) {
 		lines.push(
 			'',
-			`> ⚠️ Couldn't load the IIUM brand toolkit page <${brand.page}>. If this keeps happening, find its new address on the IIUM website and update \`brandToolkit.page\` in \`scripts/discovery.json\`.`,
+			`> ⚠️ Couldn't load the IIUM brand toolkit page <${brand.page}>. office.iium.edu.my often answers only on the campus network, so check it from campus first; if it has moved, update \`brandToolkit.page\` in \`scripts/discovery.json\`.`,
 		);
 	}
 	if (failedSeeds.length) {
 		lines.push(
 			'',
-			`> ⚠️ Couldn't load ${failedSeeds.map((s) => `<${s}>`).join(', ')}. If this keeps happening, update \`seeds\` in \`scripts/discovery.json\`.`,
+			`> ⚠️ Couldn't load ${failedSeeds.map((s) => `<${s}>`).join(', ')}. Some IIUM hosts (centre, office) answer only on the campus network, so check from campus first; if a page has moved, update \`seeds\` in \`scripts/discovery.json\`.`,
 		);
 	}
 	return lines.join('\n');
