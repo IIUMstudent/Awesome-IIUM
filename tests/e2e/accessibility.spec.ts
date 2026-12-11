@@ -5,7 +5,34 @@
  */
 
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test } from '@playwright/test';
+import { expect, type Page, test } from '@playwright/test';
+
+/**
+ * WCAG 2.1 A/AA violations on the page, minus one known false positive:
+ * axe flags Starlight's search button (label-content-name-mismatch) because
+ * its visible "Ctrl K" hint is not in the accessible name "Search". Starlight
+ * keeps it on purpose: the hint is supplementary and exposed through
+ * aria-keyshortcuts, per WCAG's Understanding 2.5.3
+ * (https://github.com/withastro/starlight/issues/4260). Only that rule on that
+ * button is dropped; every other node and rule still fails the test.
+ */
+async function wcagViolations(page: Page) {
+	const { violations } = await new AxeBuilder({ page })
+		.withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+		.analyze();
+	return violations
+		.map((v) =>
+			v.id === 'label-content-name-mismatch'
+				? {
+						...v,
+						nodes: v.nodes.filter(
+							(n) => !n.html.startsWith('<button data-open-modal'),
+						),
+					}
+				: v,
+		)
+		.filter((v) => v.nodes.length > 0);
+}
 
 test.describe('Accessibility Tests', () => {
 	test('homepage should not have any automatically detectable accessibility issues', async ({
@@ -14,11 +41,7 @@ test.describe('Accessibility Tests', () => {
 		await page.goto('/Awesome-IIUM/');
 		await page.waitForLoadState('networkidle');
 
-		const accessibilityScanResults = await new AxeBuilder({ page })
-			.withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
-			.analyze();
-
-		expect(accessibilityScanResults.violations).toEqual([]);
+		expect(await wcagViolations(page)).toEqual([]);
 	});
 
 	test('tools page should not have accessibility violations', async ({
@@ -27,11 +50,7 @@ test.describe('Accessibility Tests', () => {
 		await page.goto('/Awesome-IIUM/tools/');
 		await page.waitForLoadState('networkidle');
 
-		const accessibilityScanResults = await new AxeBuilder({ page })
-			.withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
-			.analyze();
-
-		expect(accessibilityScanResults.violations).toEqual([]);
+		expect(await wcagViolations(page)).toEqual([]);
 	});
 
 	test('dashboard page should not have accessibility violations', async ({
@@ -40,11 +59,7 @@ test.describe('Accessibility Tests', () => {
 		await page.goto('/Awesome-IIUM/dashboard/');
 		await page.waitForLoadState('networkidle');
 
-		const accessibilityScanResults = await new AxeBuilder({ page })
-			.withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
-			.analyze();
-
-		expect(accessibilityScanResults.violations).toEqual([]);
+		expect(await wcagViolations(page)).toEqual([]);
 	});
 
 	// DESIGN.md: every colour has to pass in dark mode too.
@@ -61,11 +76,7 @@ test.describe('Accessibility Tests', () => {
 			await page.waitForLoadState('networkidle');
 			await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 
-			const accessibilityScanResults = await new AxeBuilder({ page })
-				.withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
-				.analyze();
-
-			expect(accessibilityScanResults.violations).toEqual([]);
+			expect(await wcagViolations(page)).toEqual([]);
 		});
 	}
 

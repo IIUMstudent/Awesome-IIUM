@@ -7,7 +7,7 @@ name: Content Report
 
 on:
   schedule:
-    - cron: '23 2 1 * *' # 1st of each month, 02:23 UTC
+    - cron: "23 2 1 * *" # 1st of each month, 02:23 UTC
   workflow_dispatch:
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: "24"
 
       - name: Build report
         run: node scripts/content-report.mjs > report.md

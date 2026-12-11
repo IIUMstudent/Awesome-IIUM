@@ -8,7 +8,7 @@ name: Link Checker
 on:
   schedule:
     # Weekly on Sundays at 00:00 UTC
-    - cron: '0 0 * * 0'
+    - cron: "0 0 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -27,8 +27,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Build site
         run: |
@@ -83,3 +83,12 @@ jobs:
           else
             gh issue create --title "$title" --label broken-link --body-file lychee-report.md
           fi
+
+      - name: Close the report when every link works
+        if: steps.external.outputs.exit_code == '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for n in $(gh issue list --label broken-link --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --reason completed --comment "This week's check found no broken external links."
+          done

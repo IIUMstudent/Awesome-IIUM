@@ -6,7 +6,7 @@ on:
   schedule:
     # Rebuild regularly so build-time data (system status, prayer times,
     # activity feed, contributors) stays fresh without committing to master.
-    - cron: '17 */3 * * *'
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -35,8 +35,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile

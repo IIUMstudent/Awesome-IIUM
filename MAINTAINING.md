@@ -58,16 +58,21 @@ Three things keep the guide in step with them:
 
 ### Switching on the content refresh
 
-It's off until you give it an API key. It costs a small amount per run, billed
-by Anthropic.
+It's off until you give it a way to use Claude. Either works:
 
-1. Create an API key in the [Anthropic Console](https://console.anthropic.com/)
-   and set a monthly spend limit there.
-2. In this repository: **Settings → Secrets and variables → Actions → New
-   repository secret**, name `ANTHROPIC_API_KEY`, paste the key.
-3. **Settings → Actions → General → Workflow permissions:** tick **Allow GitHub
+1. **A Claude Pro or Max subscription** (no extra cost; runs count towards the
+   subscription's usage): run `claude setup-token` on your own computer and
+   save the token as a repository secret named `CLAUDE_CODE_OAUTH_TOKEN`
+   (**Settings → Secrets and variables → Actions → New repository secret**).
+2. **Or an API key**, billed per run by Anthropic: create one in the
+   [Anthropic Console](https://console.anthropic.com/), set a monthly spend
+   limit there, and save it as a repository secret named `ANTHROPIC_API_KEY`.
+
+Then:
+
+1. **Settings → Actions → General → Workflow permissions:** tick **Allow GitHub
    Actions to create and approve pull requests**.
-4. To start now instead of waiting for the 3rd: **Actions → Content Refresh →
+2. To start now instead of waiting for the 3rd: **Actions → Content Refresh →
    Run workflow**. You can type a focus, like "write a page on food at the
    Kuantan campus".
 
@@ -107,7 +112,7 @@ stops working):
   the repository variable `GOATCOUNTER_ENDPOINT` (Settings → Secrets and
   variables → Actions → Variables) to `https://<site>.goatcounter.com/count`.
 
-- **Anthropic (content refresh, optional):** the `ANTHROPIC_API_KEY` secret.
+- **Anthropic (content refresh, optional):** the `CLAUDE_CODE_OAUTH_TOKEN` (subscription) or `ANTHROPIC_API_KEY` secret.
   Whoever owns the key pays for it, so give the new maintainers their own key
   and delete yours.
 

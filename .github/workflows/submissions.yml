@@ -32,7 +32,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: "24"
 
       - name: Check the suggestion
         run: node scripts/submissions.mjs check > comment.md
@@ -81,8 +81,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Add the resource
         id: add

@@ -1,7 +1,7 @@
 name: 📚 Resource Suggestion
 description: Suggest a new resource to be added to Awesome IIUM
-title: '[Resource]: '
-labels: ['new resource', 'triage']
+title: "[Resource]: "
+labels: ["new resource", "triage"]
 body:
   - type: markdown
     attributes:
@@ -102,7 +102,7 @@ body:
       description: Briefly describe what this resource does and why it's useful for IIUM students
       placeholder: |
         This tool helps students...
-        
+
         Key features:
         - Feature 1
         - Feature 2

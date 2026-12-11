@@ -8,6 +8,7 @@
  * Client behavior: Static markup only (no client-side JS).
  * API dependencies: None.
  */
+// biome-ignore lint/correctness/noUnusedVariables: Astro reads Props to type Astro.props
 interface Props {
 	text?: string;
 	variant?: 'verified' | 'featured' | 'official';

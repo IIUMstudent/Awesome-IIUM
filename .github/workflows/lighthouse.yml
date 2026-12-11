@@ -4,13 +4,13 @@ name: Lighthouse CI
 # slow and its scores vary between runs.
 on:
   schedule:
-    - cron: '41 3 2 * *' # 2nd of each month, 03:41 UTC
+    - cron: "41 3 2 * *" # 2nd of each month, 03:41 UTC
   workflow_dispatch:
 
 jobs:
   lighthouse:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -23,8 +23,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -54,5 +54,5 @@ jobs:
         if: always()
         with:
           name: lighthouse-reports
-          path: '.lighthouseci'
+          path: ".lighthouseci"
           retention-days: 30

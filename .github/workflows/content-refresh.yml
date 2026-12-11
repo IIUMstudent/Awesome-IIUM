@@ -6,19 +6,20 @@ name: Content Refresh
 # result is one "Monthly content refresh" pull request for a maintainer to
 # review and merge. Instructions: .github/content-refresh.md.
 #
-# Off until the ANTHROPIC_API_KEY repository secret is set (see MAINTAINING.md).
+# Off until the CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY repository secret
+# is set (see MAINTAINING.md).
 # Claude can only edit files in its checkout; this workflow keeps only content
 # changes, validates them and opens the pull request itself.
 
 on:
   schedule:
-    - cron: '37 4 3 * *' # 3rd of each month, after the content report
+    - cron: "37 4 3 * *" # 3rd of each month, after the content report
   workflow_dispatch:
     inputs:
       focus:
         description: 'Optional: something specific to do this run (e.g. "write a page on food at the Kuantan campus")'
         required: false
-        default: ''
+        default: ""
 
 concurrency:
   group: content-refresh
@@ -40,11 +41,11 @@ jobs:
       - name: Check that the refresh is switched on
         id: enabled
         env:
-          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          KEY: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN || secrets.ANTHROPIC_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$KEY" ]; then
-            echo "::notice::Content refresh is off. Add the ANTHROPIC_API_KEY secret to switch it on (see MAINTAINING.md)."
+            echo "::notice::Content refresh is off. Add the CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY secret to switch it on (see MAINTAINING.md)."
             exit 0
           fi
           # One refresh at a time: a new run would start from master and
@@ -69,8 +70,8 @@ jobs:
         if: steps.enabled.outputs.on
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Gather this month's work
         if: steps.enabled.outputs.on
@@ -93,6 +94,7 @@ jobs:
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: |
@@ -160,8 +162,8 @@ jobs:
             src/content/docs/**
             scripts/coverage.json
             scripts/discovery.json
-          commit-message: 'content: monthly content refresh'
-          title: 'Monthly content refresh (${{ steps.work.outputs.today }})'
+          commit-message: "content: monthly content refresh"
+          title: "Monthly content refresh (${{ steps.work.outputs.today }})"
           body-path: ${{ runner.temp }}/pr-body.md
           labels: content-refresh
           delete-branch: true

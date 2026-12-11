@@ -37,8 +37,8 @@ jobs:
         if: steps.meta.outputs.update-type != 'version-update:semver-major'
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Lint, test and build
         if: steps.meta.outputs.update-type != 'version-update:semver-major'
@@ -67,4 +67,23 @@ jobs:
         run: gh pr merge --squash "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Without this a failing update sits open unnoticed; the comment
+      # notifies people watching the repo.
+      - name: Flag for a human
+        if: failure() || steps.meta.outputs.update-type == 'version-update:semver-major'
+        run: |
+          gh label create needs-human --color fbca04 --description "Automation could not finish this" --force
+          gh pr edit "$PR_URL" --add-label needs-human
+          if [ "$UPDATE_TYPE" = 'version-update:semver-major' ]; then
+            reason='This is a major update, so it is not merged automatically.'
+          else
+            reason="Lint, tests, build or internal links failed: $RUN_URL"
+          fi
+          gh pr comment "$PR_URL" --body "Needs a human: $reason"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          UPDATE_TYPE: ${{ steps.meta.outputs.update-type }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

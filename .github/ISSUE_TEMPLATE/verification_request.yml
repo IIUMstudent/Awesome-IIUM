@@ -1,7 +1,7 @@
 name: ✅ Verification Request
 description: Request a verified badge for a resource
-title: '[Verification]: '
-labels: ['verification', 'triage']
+title: "[Verification]: "
+labels: ["verification", "triage"]
 body:
   - type: markdown
     attributes:

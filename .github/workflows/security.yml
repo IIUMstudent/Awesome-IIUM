@@ -7,7 +7,7 @@ on:
     branches: [master]
   schedule:
     # Weekly security scan on Mondays
-    - cron: '0 1 * * 1'
+    - cron: "0 1 * * 1"
 
 permissions:
   contents: read
@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        language: ['javascript-typescript']
+        language: ["javascript-typescript"]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -50,8 +50,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
-          cache: 'pnpm'
+          node-version: "24"
+          cache: "pnpm"
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile

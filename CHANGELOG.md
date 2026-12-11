@@ -10,6 +10,15 @@ and this project adheres to
 
 ### Changed
 
+- Upgraded every dependency to its latest release, including Astro 7.4,
+  Starlight 0.43, Biome 2.6, Vitest 5, Playwright 1.65 and @vite-pwa/astro 2.
+  pnpm is now 12 (settings moved to `pnpm-workspace.yaml`), CI runs on Node 24,
+  and overrides clear the css-what and KaTeX advisories.
+- Dependabot keeps itself unblocked: Biome updates get their own pull request,
+  updates wait two days (pnpm refuses releases under a day old), and an update
+  that cannot merge automatically is labelled `needs-human` with a comment.
+- The content refresh can run on a Claude Pro or Max subscription token
+  (`CLAUDE_CODE_OAUTH_TOKEN`) as well as an API key.
 - Link check from the campus network (2026-12-10/11): replaced or removed links
   to sites that no longer exist (prereg1, passwordreset, servicedesk, ezproxy,
   censerve, radio, dev, the old ARD page, iStack help pages, programme pages and

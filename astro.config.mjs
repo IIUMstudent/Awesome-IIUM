@@ -1,7 +1,7 @@
 import { readdirSync } from 'node:fs';
 import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
-import AstroPWA from '@vite-pwa/astro';
+import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro';
 import { defineConfig } from 'astro/config';
 import { visualizer } from 'rollup-plugin-visualizer';
 import {
@@ -54,15 +54,16 @@ export default defineConfig({
 	vite: {
 		build: {
 			sourcemap: true,
-			minify: 'esbuild',
-		},
-		esbuild: {
-			// Remove console.log, console.warn, console.info in production
-			// Keep console.error for critical errors that need monitoring
-			pure:
-				process.env.NODE_ENV === 'production'
-					? ['console.log', 'console.warn', 'console.info']
-					: [],
+			rolldownOptions: {
+				// Remove console.log, console.warn, console.info in production
+				// Keep console.error for critical errors that need monitoring
+				treeshake: {
+					manualPureFunctions:
+						process.env.NODE_ENV === 'production'
+							? ['console.log', 'console.warn', 'console.info']
+							: [],
+				},
+			},
 		},
 		plugins: [
 			// Bundle size visualizer - generates stats.html after build
@@ -241,7 +242,7 @@ export default defineConfig({
 			// Pages and data come from the network first, so a deploy shows up on
 			// the next load; the cache is only used offline. Precaching HTML
 			// served every page cache-first, so visitors saw the previous deploy.
-			workbox: {
+			generateSW: {
 				globPatterns: ['**/*.{js,css,ico,png,svg,webp,woff2}'],
 				navigateFallback: null,
 				runtimeCaching: [
