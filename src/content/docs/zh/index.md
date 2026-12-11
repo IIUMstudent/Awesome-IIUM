@@ -152,7 +152,7 @@ _阅读其他语言版本：[English](../), [Melayu](../ms/), [العربية](.
 - [Facebook](https://www.facebook.com/IIUM.Official)
 - [Twitter](https://twitter.com/OfficialIIUM)
 - [Instagram](https://www.instagram.com/iiumofficial/)
-- [YouTube](https://www.youtube.com/@IIUMOfficial)
+- [YouTube](https://www.youtube.com/@OfficialIIUM)
 - [LinkedIn](https://www.linkedin.com/school/international-islamic-university-malaysia/)
 
 关注我们以获取 IIUM 的最新更新、新闻和活动！

@@ -3,7 +3,7 @@ title: 'Developers'
 description:
   'IIUM open source projects, APIs, apps and tech communities built by and for
   IIUM students.'
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 > Open source projects, APIs, and tech communities within IIUM.
@@ -12,14 +12,12 @@ lastUpdated: 2026-10-14
 
 - **[iium_schedule](https://github.com/iqfareez/iium_schedule)** (`dart`) - A
   library to fetch IIUM course schedules and subject data.
-- **[gomaluum](https://github.com/nrmnqdds/gomaluum)** - An unofficial API proxy
-  for i-Ma'luum, enabling developers to build apps integrating with the student
-  portal.
 
 ## 📱 Open Source Apps
 
-- **[Simplified i-Ma'luum](https://github.com/nrmnqdds/simplified-imaluum)** - A
-  modern, mobile-friendly interface for the student portal.
+- **[i-Ma'luum v2](https://github.com/nrmnqdds/imaluum-v2)** - A modern,
+  mobile-friendly interface for the student portal (successor to Simplified
+  i-Ma'luum, now archived).
 - **[IIUM Schedule Mobile App](https://github.com/iqfareez/iium_schedule)** -
   Mobile app for viewing class schedules and campus information.
 

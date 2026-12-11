@@ -11,7 +11,7 @@ tags:
   - gombak
 campus: gombak
 kulliyyah: AIKOL
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 The Ahmad Ibrahim Kulliyyah of Laws (AIKOL) at the Gombak campus teaches both
@@ -22,7 +22,7 @@ Ahmad bin Mohamed Ibrahim, its founding father.
 
 - [AIKOL Website](https://kulliyyah.iium.edu.my/aikol/) - Programmes, staff,
   news and the current management team.
-- [Departments](https://kulliyyah.iium.edu.my/aikol/departments-2/) - What each
+- [Departments](https://kulliyyah.iium.edu.my/aikol/departments/) - What each
   department teaches.
 - [Give to AIKOL](https://kulliyyah.iium.edu.my/aikol/give-to-aikol/) -
   Contribute to the kulliyyah.

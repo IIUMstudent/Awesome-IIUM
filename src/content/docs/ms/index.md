@@ -223,7 +223,7 @@ Kekal berhubung dengan UIAM melalui saluran media sosial rasmi kami:
 - [Facebook](https://www.facebook.com/IIUM.Official)
 - [Twitter](https://twitter.com/OfficialIIUM)
 - [Instagram](https://www.instagram.com/iiumofficial/)
-- [YouTube](https://www.youtube.com/@IIUMOfficial)
+- [YouTube](https://www.youtube.com/@OfficialIIUM)
 - [LinkedIn](https://www.linkedin.com/school/international-islamic-university-malaysia/)
 
 Ikuti kami untuk mendapatkan kemas kini, berita, dan acara terkini dari UIAM!

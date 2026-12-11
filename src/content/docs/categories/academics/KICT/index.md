@@ -12,7 +12,7 @@ tags:
   - gombak
 campus: gombak
 kulliyyah: KICT
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 The Kulliyyah of Information and Communication Technology (KICT) teaches
@@ -50,7 +50,7 @@ Current programmes and study plans are on the
 - [Dean's Office](https://kulliyyah.iium.edu.my/kict/deans-office-3/)
 - [Academic & Internationalization Office](https://kulliyyah.iium.edu.my/kict/academic-internationalisation-office-3/)
 - [Postgraduate Office](https://kulliyyah.iium.edu.my/kict/postgraduate-office-3/)
-- [Student Development & Community Engagement Office](https://kulliyyah.iium.edu.my/kict/student-development-community-engagement-office/)
+- [Student Development & Community Engagement Office](https://kulliyyah.iium.edu.my/kict/sdce/)
 - [Centre For Information Technology Advancement](https://kulliyyah.iium.edu.my/kict/centre-for-i-t-a/)
 - [Centre Of Excellence For Cyber Security](https://kulliyyah.iium.edu.my/kict/centre-of-e-c-s/)
 

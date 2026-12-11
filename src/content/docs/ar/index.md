@@ -203,7 +203,7 @@ _اقرأ هذا بلغات أخرى: [English](../), [Melayu](../ms/), [中文]
 - [فيسبوك](https://www.facebook.com/IIUM.Official)
 - [تويتر](https://twitter.com/OfficialIIUM)
 - [إنستغرام](https://www.instagram.com/iiumofficial/)
-- [يوتيوب](https://www.youtube.com/@IIUMOfficial)
+- [يوتيوب](https://www.youtube.com/@OfficialIIUM)
 - [لينكد إن](https://www.linkedin.com/school/international-islamic-university-malaysia/)
 
 تابعنا للحصول على آخر التحديثات والأخبار والفعاليات من الجامعة!

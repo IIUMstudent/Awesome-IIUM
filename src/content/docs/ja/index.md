@@ -162,7 +162,7 @@ _他の言語で読む：[English](../), [Melayu](../ms/), [中文](../zh/),
 - [Facebook](https://www.facebook.com/IIUM.Official)
 - [Twitter](https://twitter.com/OfficialIIUM)
 - [Instagram](https://www.instagram.com/iiumofficial/)
-- [YouTube](https://www.youtube.com/@IIUMOfficial)
+- [YouTube](https://www.youtube.com/@OfficialIIUM)
 - [LinkedIn](https://www.linkedin.com/school/international-islamic-university-malaysia/)
 
 フォローして、IIUMからの最新情報、ニュース、イベントを入手してください！

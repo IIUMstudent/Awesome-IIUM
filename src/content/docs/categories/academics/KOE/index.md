@@ -9,7 +9,7 @@ tags:
   - gombak
 campus: gombak
 kulliyyah: KOE
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 The Kulliyyah of Engineering (KOE), opened in 1994, is at the Gombak campus. It
@@ -21,8 +21,8 @@ Board of Engineers Malaysia.
 - [KOE Website](https://kulliyyah.iium.edu.my/koe/) - Programmes, news and
   resources.
 - [Dean's Message](https://kulliyyah.iium.edu.my/koe/deans/) - The current dean.
-- [Academic Programmes](https://kulliyyah.iium.edu.my/koe/academic/)
-- [Resources](https://kulliyyah.iium.edu.my/koe/resources/)
+- [Academic Programmes](https://kulliyyah.iium.edu.my/koe/list-of-undergraduate-programmes/)
+- [Resources](https://kulliyyah.iium.edu.my/koe/resourcesfor-students/)
 - [Alumni](https://kulliyyah.iium.edu.my/koe/alumni/)
 
 ## 📚 Departments
@@ -42,8 +42,8 @@ Each department has its own website with its programmes, labs and staff:
 Bachelor of Engineering (Honours) programmes include Aerospace, Chemical, Civil,
 Electrical and Electronic, Manufacturing, Materials, Mechanical and Mechatronics
 engineering. Master's and PhD programmes are offered by each department. See the
-[programmes page](https://kulliyyah.iium.edu.my/koe/academic/) for the current
-list.
+[programmes page](https://kulliyyah.iium.edu.my/koe/list-of-undergraduate-programmes/)
+for the current list.
 
 ## 🔗 Quick Links
 

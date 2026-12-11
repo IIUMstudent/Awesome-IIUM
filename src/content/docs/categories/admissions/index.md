@@ -3,7 +3,7 @@ title: 'Admissions'
 description:
   'How to apply to IIUM: undergraduate, foundation, postgraduate and
   international applicants.'
-lastUpdated: 2026-10-14
+lastUpdated: 2026-12-11
 ---
 
 > Where to apply, what you need, and what happens after you get an offer.
@@ -22,9 +22,8 @@ the routes and links to the official pages that publish the current details.
 
 ## 🏛 Official Links
 
-- [Admission Information](https://iium.edu.my/my/page/admission-information) -
-  General entry requirements, including the English and Arabic language
-  requirements.
+- [Admission Information](https://www.iium.edu.my/admissions/) - General entry
+  requirements, including the English and Arabic language requirements.
 - [Academic Management and Admission Division (AMAD)](https://division.iium.edu.my/amad/) -
   The division that handles admissions, registration and academic records.
 - [Centre for Foundation Studies](https://centre.iium.edu.my/cfs/) - Foundation
@@ -38,7 +37,7 @@ Most programmes are taught in English, and some in Arabic. If you don't have an
 accepted English test result (such as IELTS or TOEFL), IIUM tests you with its
 own placement test when you arrive, and you may need to take language courses
 before your degree courses. The required scores are on the
-[Admission Information](https://iium.edu.my/my/page/admission-information) page.
+[Admission Information](https://www.iium.edu.my/admissions/) page.
 
 ## ✅ After You Get an Offer
 
